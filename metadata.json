@@ -1,0 +1,6 @@
+{
+  "name": "VibeStock API & Creative Market",
+  "description": "Premium stock image & video library featuring contributor portal, custom developer API integration, asset monetization, analytics dashboard, and subscription-tier licensing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
